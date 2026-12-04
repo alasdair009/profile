@@ -61,7 +61,7 @@
     "@types/react-vertical-timeline-component": "^3.3.6",
     "@vercel/analytics": "^1.2.2",
     "@vercel/speed-insights": "^1.0.7",
-    "axios": "^1.7.9",
+    "axios": "^1.22.0",
     "chromatic": "^13.3.0",
     "dotenv": "^16.3.1",
     "eslint": "9.39.5",
