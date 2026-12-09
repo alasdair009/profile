@@ -3,7 +3,7 @@ import { Heading, Map, Paragraph, Spacer, StatBox, Table } from "@/entities";
 import { sizes } from "@/styles/tokens";
 import styles from "./Rollercoasters.module.css";
 import Image from "next/image";
-import imageUrlBuilder, { SanityImageSource } from "@sanity/image-url";
+import { createImageUrlBuilder, SanityImageSource } from "@sanity/image-url";
 import { MarkerProps } from "@react-google-maps/api";
 import type { SanityClient } from "@sanity/client";
 
@@ -93,7 +93,7 @@ export function Rollercoasters({
                 {rollercoaster.themeparkLogo && (
                   <figure className={styles.themeParkLogoFigure}>
                     <Image
-                      src={imageUrlBuilder(sanityClient)
+                      src={createImageUrlBuilder(sanityClient)
                         .image(rollercoaster.themeparkLogo.asset)
                         .url()}
                       alt={`${rollercoaster.themeparkTitle} logo`}

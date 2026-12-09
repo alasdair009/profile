@@ -1,6 +1,6 @@
 import { HTMLAttributes } from "react";
 import { Card, ErrorText } from "@/entities";
-import imageUrlBuilder from "@sanity/image-url";
+import { createImageUrlBuilder } from "@sanity/image-url";
 import { GET_ALL_POSTS, Post } from "@/lib/sanity/queries";
 import type { SanityClient } from "@sanity/client";
 import styles from "./BlogList.module.css";
@@ -39,7 +39,7 @@ export async function BlogList({
             href={`/blog/${post.slug.current}`}
             title={post.title}
             date={postDate}
-            image={imageUrlBuilder(sanityClient)
+            image={createImageUrlBuilder(sanityClient)
               .image(post.mainImage.asset)
               .url()}
             imageAlt={`Image for the ${post.title} article`}

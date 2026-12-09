@@ -1,7 +1,7 @@
 import { BlogArticle } from "@/entities";
 import { generateMetaData, myName } from "@/lib/metadata";
 import { sanityClient } from "@/lib/sanity/client";
-import imageUrlBuilder from "@sanity/image-url";
+import { createImageUrlBuilder } from "@sanity/image-url";
 import { Post } from "@/lib/sanity/queries";
 import { notFound } from "next/navigation";
 import { siteOrigin } from "@/lib/domains";
@@ -32,7 +32,7 @@ export async function generateMetadata({
       post.title,
       post.description,
       `blog/${post.slug.current}`,
-      imageUrlBuilder(sanityClient).image(post.mainImage.asset).url(),
+      createImageUrlBuilder(sanityClient).image(post.mainImage.asset).url(),
       "article",
       {
         publishedTime: new Date(post.publishedAt).toISOString(),
@@ -72,7 +72,9 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
     },
     headline: post.title,
     description: post.description,
-    image: [imageUrlBuilder(sanityClient).image(post.mainImage.asset).url()],
+    image: [
+      createImageUrlBuilder(sanityClient).image(post.mainImage.asset).url(),
+    ],
     datePublished: post.publishedAt,
     dateModified: post._updatedAt,
     author: {

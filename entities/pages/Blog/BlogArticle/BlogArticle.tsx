@@ -2,7 +2,7 @@ import { HTMLAttributes } from "react";
 import styles from "./BlogArticle.module.css";
 import type { SanityClient } from "@sanity/client";
 import { Article, Link } from "@/entities";
-import imageUrlBuilder from "@sanity/image-url";
+import { createImageUrlBuilder } from "@sanity/image-url";
 import { PortableText } from "@portabletext/react";
 import { Post } from "@/lib/sanity/queries";
 import { getPtComponents } from "@/entities/pages/Blog/BlogArticle/portableTextComponents";
@@ -31,7 +31,9 @@ export async function BlogArticle({
       <Article
         heading={`${post.title}`}
         date={new Date(post.publishedAt)}
-        image={imageUrlBuilder(sanityClient).image(post.mainImage.asset).url()}
+        image={createImageUrlBuilder(sanityClient)
+          .image(post.mainImage.asset)
+          .url()}
       >
         <PortableText value={post.body} components={ptComponents} />
       </Article>

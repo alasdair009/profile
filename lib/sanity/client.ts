@@ -1,5 +1,6 @@
 import { createClient } from "@sanity/client";
-import imageUrlBuilder, { SanityImageSource } from "@sanity/image-url";
+import type { SanityImageSource } from "@sanity/image-url";
+import { createImageUrlBuilder } from "@sanity/image-url";
 
 export const sanityClient = createClient({
   projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID,
@@ -9,5 +10,5 @@ export const sanityClient = createClient({
 });
 
 export const urlFor = (asset: SanityImageSource) => {
-  return imageUrlBuilder(sanityClient).image(asset);
+  return createImageUrlBuilder(sanityClient).image(asset);
 };
