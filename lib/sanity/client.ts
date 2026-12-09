@@ -1,6 +1,5 @@
-import { createClient } from "next-sanity";
-import imageUrlBuilder from "@sanity/image-url";
-import { SanityImageSource } from "@sanity/asset-utils";
+import { createClient } from "@sanity/client";
+import imageUrlBuilder, { SanityImageSource } from "@sanity/image-url";
 
 export const sanityClient = createClient({
   projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID,

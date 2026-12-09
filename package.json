@@ -30,12 +30,13 @@
   "dependencies": {
     "@fontsource-variable/inter": "^5.2.8",
     "@portabletext/react": "^7.0.1",
+    "@portabletext/types": "^4.0.3",
     "@react-google-maps/api": "^2.20.5",
+    "@sanity/client": "^8.18.0",
     "@sparticuz/chromium": "^138.0.2",
     "@vercel/edge-config": "^1.4.0",
     "mysql2": "^3.26.1",
     "next": "16.5.0",
-    "next-sanity": "^13.5.2",
     "next-view-transitions": "^0.3.4",
     "ogl": "^1.0.11",
     "pdf-lib": "^1.17.1",
@@ -89,9 +90,6 @@
   "overrides": {
     "@istanbuljs/load-nyc-config": {
       "js-yaml": "4.3.2"
-    },
-    "@sanity/workbench-cli": {
-      "@module-federation/vite": "1.23.9"
     },
     "@vercel/frameworks": {
       "js-yaml": "4.3.2",

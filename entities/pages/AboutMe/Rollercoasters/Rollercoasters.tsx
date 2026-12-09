@@ -3,10 +3,9 @@ import { Heading, Map, Paragraph, Spacer, StatBox, Table } from "@/entities";
 import { sizes } from "@/styles/tokens";
 import styles from "./Rollercoasters.module.css";
 import Image from "next/image";
-import imageUrlBuilder from "@sanity/image-url";
+import imageUrlBuilder, { SanityImageSource } from "@sanity/image-url";
 import { MarkerProps } from "@react-google-maps/api";
-import type { SanityClient } from "next-sanity";
-import { SanityImageSource } from "@sanity/asset-utils";
+import type { SanityClient } from "@sanity/client";
 
 export type Rollercoaster = {
   title: string;

@@ -1,5 +1,5 @@
 import { GET_ALL_POSTS, Post } from "./queries";
-import { SanityClient } from "next-sanity";
+import { SanityClient } from "@sanity/client";
 
 export const mockPosts: Post[] = [
   {
@@ -14,10 +14,7 @@ export const mockPosts: Post[] = [
     listed: false,
     description: "",
     categories: [],
-    body: {
-      _type: "",
-      _key: "",
-    },
+    body: [],
     _updatedAt: "2024-02-10T12:00:00Z",
   },
   {
@@ -31,10 +28,7 @@ export const mockPosts: Post[] = [
     listed: false,
     description: "",
     categories: [],
-    body: {
-      _type: "",
-      _key: "",
-    },
+    body: [],
     _updatedAt: "2024-03-05T09:00:00Z",
   },
 ];

@@ -1,7 +1,7 @@
 import { BlogList, Heading, Paragraph } from "@/entities";
 import { HTMLAttributes, Suspense } from "react";
 import styles from "./Blog.module.css";
-import { SanityClient } from "next-sanity";
+import type { SanityClient } from "@sanity/client";
 
 type BlogProps = {
   sanityClient: SanityClient;

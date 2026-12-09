@@ -1,5 +1,5 @@
-import { SanityImageSource } from "@sanity/asset-utils";
-import { PortableTextBlock } from "@sanity/types";
+import type { SanityImageSource } from "@sanity/image-url";
+import type { PortableTextBlock } from "@portabletext/types";
 
 export const GET_ALL_POSTS = `*[_type == "post" && listed == true] | order(publishedAt desc) {
   _id,
@@ -54,7 +54,7 @@ export type Post = {
   mainImage: {
     asset: SanityImageSource;
   };
-  body: PortableTextBlock;
+  body: PortableTextBlock[];
 };
 
 export const GET_ALL_ROLLERCOASTERS = `*[_type == "rollercoasters"] | order(firstRidden desc) {

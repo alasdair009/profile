@@ -2,7 +2,7 @@ import { HTMLAttributes } from "react";
 import { Card, ErrorText } from "@/entities";
 import imageUrlBuilder from "@sanity/image-url";
 import { GET_ALL_POSTS, Post } from "@/lib/sanity/queries";
-import { SanityClient } from "next-sanity";
+import type { SanityClient } from "@sanity/client";
 import styles from "./BlogList.module.css";
 import type { ImageProps } from "next/image";
 

@@ -1,6 +1,6 @@
 import { HTMLAttributes } from "react";
 import styles from "./BlogArticle.module.css";
-import { SanityClient } from "next-sanity";
+import type { SanityClient } from "@sanity/client";
 import { Article, Link } from "@/entities";
 import imageUrlBuilder from "@sanity/image-url";
 import { PortableText } from "@portabletext/react";
