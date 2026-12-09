@@ -71,5 +71,19 @@ const config: StorybookConfig = {
       },
     });
   },
+  storySorts: [
+    {
+      order: [
+        "Alasdair Macrae Design",
+        "Design Tokens",
+        "atoms",
+        "molecules",
+        "organisms",
+        "templates",
+        "pages",
+        "experimental",
+      ],
+    },
+  ],
 };
 export default config;

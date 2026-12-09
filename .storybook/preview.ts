@@ -45,20 +45,6 @@ const preview: Preview = {
     docs: {
       theme: theme,
     },
-    options: {
-      storySort: {
-        order: [
-          "Alasdair Macrae Design",
-          "Design Tokens",
-          "atoms",
-          "molecules",
-          "organisms",
-          "templates",
-          "pages",
-          "experimental",
-        ],
-      },
-    },
     rsc: false,
     viewport: {
       options: customViewports,
